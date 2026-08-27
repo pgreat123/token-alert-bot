@@ -1,0 +1,9 @@
+node_modules/
+.env
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.log
+80
+dist/
